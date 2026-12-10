@@ -1,30 +1,17 @@
 # Self Driving Car Project
-Replace this text with a brief description (2-3 sentences) of your project. This description should draw the reader in and make them interested in what you've built. You can include what the biggest challenges, takeaways, and triumphs from completing the project were. As you complete your portfolio, remember your audience is less familiar than you are with all that your project entails!
+I build an autonomous model self-driving car using an Arduino, Raspberry Pi, PiCam, as well as YOLO computer vision software. The following videos detail my engineering process, and are split up by various milestones.
 
-You should comment out all portions of your portfolio that you have not completed yet, as well as any instructions:
-```HTML 
-<!--- This is an HTML comment in Markdown -->
-<!--- Anything between these symbols will not render on the published site -->
-```
 
 | **Engineer** | **School** | **Area of Interest** | **Grade** |
 |:--:|:--:|:--:|:--:|
-| Anya B | Edgemont High School | Computer Engineering | Rising Sophomore
+| Anya B | Edgemont High School | Machine Learning, Robotics | Junior
 
-**Replace the BlueStamp logo below with an image of yourself and your completed project. Follow the guide [here](https://tomcam.github.io/least-github-pages/adding-images-github-pages-site.html) if you need help.**
-
-![Headstone Image](logo.svg)
   
 # Final Milestone
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EZRZrDuu63A?si=5zUuNizboOwvPfhl" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-For your final milestone, explain the outcome of your project. Key details to include are:
-- What you've accomplished since your previous milestone
-- What your biggest challenges and triumphs were at BSE
-- A summary of key topics you learned about
-- What you hope to learn in the future after everything you've learned at BSE
-
+To provide the car with autonomous driving capabilities, I deployed the YOLO computer vision framework. I did this through utilizing YOLO's pre-trained dataset, particularly for detecting people, and I programmed the car to follow a person that it detects in its path. The PiCam would try to keep the person in the center of the image frame, and thus sends signals to the Arduino to recalibrate and move the car in a certain direction; thus, the car is able to drive independent of human intervention.
 
 
 # Second Milestone
@@ -38,9 +25,6 @@ I achieved my second milestone by adding on auxiliary functions to the self-driv
 <iframe width="560" height="315" src="https://www.youtube.com/embed/DfVpINkoD8E?si=P-HraV8CjgleFHOj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 I completed my first milestone by assembling the basic structure of my car, and writing code for the car to perform fundamental functions, like turning or accelerating. I was able to connect the Arduino to the motor (through the motor driver), as well as to secondary components, such as the various obstacle avoidance modules. My favorite element is the line tracking module, which is able to detect a black line on a white surface, and then follow the line by micro-rotating the left and right motors. In the future, I want to calibrate the motors to make sure that they move at the same rate, instead of causing the car to veer to the right. I also want to have the car detect and follow pre-programmed objects, which will utilize AI as well as a Raspberry Pi board instead of an Arduino.
-
-# Schematics 
-Here's where you'll put images of your schematics. [Tinkercad](https://www.tinkercad.com/blog/official-guide-to-tinkercad-circuits) and [Fritzing](https://fritzing.org/learning/) are both great resoruces to create professional schematic diagrams, though BSE recommends Tinkercad becuase it can be done easily and for free in the browser. 
 
 # Code
 Here's where you'll put your code. The syntax below places it into a block of code. Follow the guide [here]([url](https://www.markdownguide.org/extended-syntax/)) to learn how to customize it to your project needs. 
@@ -59,8 +43,6 @@ void loop() {
 ```
 
 # Bill of Materials
-Here's where you'll list the parts in your project. To add more rows, just copy and paste the example rows below.
-Don't forget to place the link of where to buy each component inside the quotation marks in the corresponding row after href =. Follow the guide [here]([url](https://www.markdownguide.org/extended-syntax/)) to learn how to customize this to your project needs. 
 
 | **Part** | **Note** | **Price** | **Link** |
 |:--:|:--:|:--:|:--:|
@@ -72,12 +54,3 @@ Don't forget to place the link of where to buy each component inside the quotati
 | Bonai power bank | To power the RaspberryPi | $9.99 | <a href="https://www.amazon.com/dp/B072K24KDR?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_1"> Link </a> |
 | Raspberry Pi Camera Module with case | PiCam to connect to the RaspberryPi | $9.99 | <a href="https://www.amazon.com/gp/product/B07RWCGX5K/ref=ox_sc_act_title_1?smid=A2IAB2RW3LLT8D&psc=1"> Link </a> |
 | Raspberry Pi Camera Module mount | To mount the PiCam on the car for better visibility when moving | $15.99 | <a href="https://www.amazon.com/Adjustable-Raspberry-Camera-Module-Mount/dp/B08C26BQ52/ref=sr_1_2?crid=1GJ1DIDWD1CBX&dib=eyJ2IjoiMSJ9.gJQ86zAbHGpz5H8OApLNYmQ7JOrSwdaoBWTlM-Fb80TiJucMimO0ZKmR7-Mns19OYkegYplHxsjiZ_xLHUBPmgEZosY0NzWCVFhIulez-Hwqy1zFfQsevOnBFw0ZoOTrbsWB67S7KGeu3kxPci6ALw3M-kSzUYFn_bY9RmutRPwhE7BZ-2JrZQ2LkYtzcGwcENlt-migdZM3DyzqLMTnJA3sOOOBm7HG7d4N6gDoeG4.FzrSXbvfw-UUEe2d8XVeT0V_MmvEbmPa38cGCSM_2Tc&dib_tag=se&keywords=tilt+adjustable+raspi+cam+module+v2+mount&qid=1754934931&sprefix=tilt+adjustable+raspi+cam+module+v2+moun%2Caps%2C68&sr=8-2"> Link </a> |
-
-
-# Other Resources/Examples
-One of the best parts about Github is that you can view how other people set up their own work. Here are some past BSE portfolios that are awesome examples. You can view how they set up their portfolio, and you can view their index.md files to understand how they implemented different portfolio components.
-- [Example 1](https://trashytuber.github.io/YimingJiaBlueStamp/)
-- [Example 2](https://sviatil0.github.io/Sviatoslav_BSE/)
-- [Example 3](https://arneshkumar.github.io/arneshbluestamp/)
-
-To watch the BSE tutorial on how to create a portfolio, click here.
