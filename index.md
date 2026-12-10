@@ -27,7 +27,6 @@ I achieved my second milestone by adding on auxiliary functions to the self-driv
 I completed my first milestone by assembling the basic structure of my car, and writing code for the car to perform fundamental functions, like turning or accelerating. I was able to connect the Arduino to the motor (through the motor driver), as well as to secondary components, such as the various obstacle avoidance modules. My favorite element is the line tracking module, which is able to detect a black line on a white surface, and then follow the line by micro-rotating the left and right motors. In the future, I want to calibrate the motors to make sure that they move at the same rate, instead of causing the car to veer to the right. I also want to have the car detect and follow pre-programmed objects, which will utilize AI as well as a Raspberry Pi board instead of an Arduino.
 
 # Code
-Here's where you'll put your code. The syntax below places it into a block of code. Follow the guide [here]([url](https://www.markdownguide.org/extended-syntax/)) to learn how to customize it to your project needs. 
 
 # Car_base_code
 ```c++
